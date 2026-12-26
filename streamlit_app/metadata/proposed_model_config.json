@@ -1,0 +1,51 @@
+{
+  "experiment_id": "s1_mobilenetv2",
+  "model_id": "mobilenetv2",
+  "model": "MobileNetV2",
+  "scenario": 1,
+  "run_signature": "bd6f3539caedd2d82c56f68a370818d54bf72d44ac319111c5180d6319ef29b6",
+  "input_shape": [
+    224,
+    224,
+    3
+  ],
+  "input_dtype": "float32",
+  "input_range": [
+    0,
+    255
+  ],
+  "resize": "OpenCV INTER_AREA",
+  "clahe_enabled": false,
+  "clahe": {
+    "color_space": "LAB",
+    "channel": "L",
+    "clip_limit": 2.0,
+    "tile_grid": [
+      8,
+      8
+    ]
+  },
+  "class_mapping": {
+    "Kawung": 0,
+    "Mega Mendung": 1,
+    "Parang": 2,
+    "Truntum": 3
+  },
+  "augmentation": {
+    "flip": "horizontal_and_vertical",
+    "rotation": 0.1,
+    "zoom": 0.1,
+    "brightness": 0.1,
+    "value_range": [
+      0,
+      255
+    ]
+  },
+  "normalization_in_model": "Skala [−1, 1]",
+  "validation_accuracy": 0.9356725215911865,
+  "validation_loss": 0.27343451976776123,
+  "best_epoch": 16,
+  "learning_rate": 0.0001,
+  "imagenet_weights": true,
+  "smoke_test": false
+}

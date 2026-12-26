@@ -1,1 +1,41 @@
-Dataset_Batik_Keraton/
+
+# ==============================
+# Python Virtual Environment
+# ==============================
+.venv-deploy/
+.venv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+*.pyo
+.ipynb_checkpoints/
+
+# Environment Variables
+.env
+.env.*
+
+# Original Dataset
+/Dataset Batik Keraton/
+/Dataset_Batik_Keraton/
+
+# Original Experiment Results
+/batik_keraton_results/
+/batik_keraton_results.zip
+
+# Code Ocean Deployment
+/codeocean_capsule/data/
+/codeocean_capsule/results/
+
+# Personal Images
+WhatsApp Image*
+
+# Temporary Files
+*.tmp
+*.log
+
+# Operating System
+.DS_Store
+Thumbs.db

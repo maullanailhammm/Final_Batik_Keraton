@@ -1,0 +1,237 @@
+{
+  "artifact_type": "generated_evaluation",
+  "generated_utc": "2026-12-20T18:41:19.962884+00:00",
+  "started_utc": "2026-12-20T18:41:12.898033+00:00",
+  "experiment_id": "s1_mobilenetv2",
+  "model_id": "mobilenetv2",
+  "model": "MobileNetV2",
+  "scenario": 1,
+  "model_info": {
+    "keras_model_name": "mobilenetv2",
+    "input_shape": [
+      null,
+      224,
+      224,
+      3
+    ],
+    "output_shape": [
+      null,
+      4
+    ],
+    "parameters_total": 2422468,
+    "parameters_trainable": 164484,
+    "parameters_non_trainable": 2257984,
+    "internal_normalization": {
+      "layer_name": "rescale_minus1_1",
+      "layer_class": "Rescaling",
+      "scale": 0.00784313725490196,
+      "offset": -1.0,
+      "maps_0_255_to": [
+        -1.0,
+        1.0
+      ]
+    }
+  },
+  "preprocessing": {
+    "color_space": "RGB (OpenCV imdecode IMREAD_COLOR | IMREAD_IGNORE_ORIENTATION)",
+    "resize": "224x224 (cv2.INTER_AREA)",
+    "dtype": "float32",
+    "input_range": [
+      0,
+      255
+    ],
+    "clahe_enabled": false,
+    "augmentation_enabled": false,
+    "external_normalization": false
+  },
+  "dataset_validation": {
+    "manifest_total_rows": 1799,
+    "testing_rows": 187,
+    "class_distribution": {
+      "Kawung": 54,
+      "Mega Mendung": 49,
+      "Parang": 42,
+      "Truntum": 42
+    },
+    "missing_files_count": 0,
+    "extra_files_count": 0,
+    "label_mismatch_count": 0,
+    "md5_mismatch_count": 0,
+    "pixel_sha256_mismatch_count": 0,
+    "decode_error_count": 0,
+    "missing_files": [],
+    "extra_files": [],
+    "label_mismatches": [],
+    "md5_mismatches": [],
+    "pixel_sha256_mismatches": [],
+    "decode_errors": [],
+    "preprocessed_shape": [
+      187,
+      224,
+      224,
+      3
+    ],
+    "preprocessed_dtype": "float32",
+    "preprocessed_min": 0.0,
+    "preprocessed_max": 255.0,
+    "preprocessed_mean": 119.54137420654297,
+    "integrity_verified": true
+  },
+  "inference": {
+    "batch_size": 32,
+    "inference_seconds": 3.8227925000101095,
+    "total_runtime_seconds": 7.064269399998011,
+    "probability_sum_max_abs_error": 2.384185791015625e-07
+  },
+  "metrics": {
+    "total_samples": 187,
+    "correct_predictions": 170,
+    "incorrect_predictions": 17,
+    "accuracy": 0.9090909090909091,
+    "macro_specificity": 0.9696494797713925,
+    "macro_precision": 0.9089014361386075,
+    "macro_recall": 0.9136432350718064,
+    "macro_f1": 0.9105906556688432,
+    "macro_auc": 0.9813395143340132,
+    "weighted_precision": 0.9094768030610294,
+    "weighted_recall": 0.9090909090909091,
+    "weighted_f1": 0.9086106017824495,
+    "weighted_auc": 0.9806427974947429,
+    "test_loss": 0.3206513524055481
+  },
+  "per_class_metrics": [
+    {
+      "class_id": 0,
+      "label": "Kawung",
+      "tp": 46,
+      "tn": 128,
+      "fp": 5,
+      "fn": 8,
+      "precision": 0.9019607843137255,
+      "recall": 0.8518518518518519,
+      "f1": 0.8761904761904762,
+      "specificity": 0.9624060150375939,
+      "support": 54,
+      "accuracy_ovr": 0.93048128342246,
+      "roc_auc_ovr": 0.9647730437204121
+    },
+    {
+      "class_id": 1,
+      "label": "Mega Mendung",
+      "tp": 44,
+      "tn": 135,
+      "fp": 3,
+      "fn": 5,
+      "precision": 0.9361702127659575,
+      "recall": 0.8979591836734694,
+      "f1": 0.9166666666666666,
+      "specificity": 0.9782608695652174,
+      "support": 49,
+      "accuracy_ovr": 0.9572192513368984,
+      "roc_auc_ovr": 0.9911268855368234
+    },
+    {
+      "class_id": 2,
+      "label": "Parang",
+      "tp": 39,
+      "tn": 140,
+      "fp": 5,
+      "fn": 3,
+      "precision": 0.8863636363636364,
+      "recall": 0.9285714285714286,
+      "f1": 0.9069767441860465,
+      "specificity": 0.9655172413793104,
+      "support": 42,
+      "accuracy_ovr": 0.9572192513368984,
+      "roc_auc_ovr": 0.976190476190476
+    },
+    {
+      "class_id": 3,
+      "label": "Truntum",
+      "tp": 41,
+      "tn": 141,
+      "fp": 4,
+      "fn": 1,
+      "precision": 0.9111111111111111,
+      "recall": 0.9761904761904762,
+      "f1": 0.9425287356321839,
+      "specificity": 0.9724137931034482,
+      "support": 42,
+      "accuracy_ovr": 0.9732620320855615,
+      "roc_auc_ovr": 0.9932676518883415
+    }
+  ],
+  "confusion_matrix": {
+    "labels": [
+      "Kawung",
+      "Mega Mendung",
+      "Parang",
+      "Truntum"
+    ],
+    "matrix": [
+      [
+        46,
+        2,
+        3,
+        3
+      ],
+      [
+        3,
+        44,
+        1,
+        1
+      ],
+      [
+        2,
+        1,
+        39,
+        0
+      ],
+      [
+        0,
+        0,
+        1,
+        41
+      ]
+    ]
+  },
+  "classification_report": {
+    "Kawung": {
+      "precision": 0.9019607843137255,
+      "recall": 0.8518518518518519,
+      "f1-score": 0.8761904761904762,
+      "support": 54.0
+    },
+    "Mega Mendung": {
+      "precision": 0.9361702127659575,
+      "recall": 0.8979591836734694,
+      "f1-score": 0.9166666666666666,
+      "support": 49.0
+    },
+    "Parang": {
+      "precision": 0.8863636363636364,
+      "recall": 0.9285714285714286,
+      "f1-score": 0.9069767441860465,
+      "support": 42.0
+    },
+    "Truntum": {
+      "precision": 0.9111111111111111,
+      "recall": 0.9761904761904762,
+      "f1-score": 0.9425287356321839,
+      "support": 42.0
+    },
+    "accuracy": 0.9090909090909091,
+    "macro avg": {
+      "precision": 0.9089014361386075,
+      "recall": 0.9136432350718064,
+      "f1-score": 0.9105906556688432,
+      "support": 187.0
+    },
+    "weighted avg": {
+      "precision": 0.9094768030610294,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.9086106017824495,
+      "support": 187.0
+    }
+  }
+}

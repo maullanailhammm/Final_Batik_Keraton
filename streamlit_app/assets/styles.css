@@ -1,0 +1,306 @@
+/* BatikLens — Editorial Heritage Design System
+ * Palette: Warm Ivory, Deep Charcoal, Sogan Brown, Muted Antique Gold
+ */
+
+:root {
+  --ivory: #F8F4EC;
+  --paper: #FFFDF9;
+  --sand: #F0E9DC;
+  --border: #DDD2BE;
+  --border-strong: #C8B89C;
+  --ink: #231F1A;
+  --muted: #5C5347;
+  --sogan: #6B4423;
+  --sogan-dark: #4E3018;
+  --gold: #9C7A3C;
+  --indigo: #2B3A4A;
+}
+
+/* Main layout rhythm */
+.stApp {
+  background-color: var(--ivory);
+  color: var(--ink);
+}
+
+.block-container {
+  max-width: 1120px;
+  padding-top: 2.2rem;
+  padding-bottom: 3rem;
+}
+
+/* Editorial serif headings */
+h1, h2, h3, .bl-serif {
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  color: var(--ink);
+  letter-spacing: -0.01em;
+}
+
+.bl-kicker {
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--sogan);
+  margin-bottom: 0.4rem;
+}
+
+.bl-title {
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: clamp(1.9rem, 3.1vw, 2.55rem);
+  font-weight: 600;
+  line-height: 1.18;
+  color: var(--ink);
+  margin: 0 0 0.65rem 0;
+}
+
+.bl-subtitle {
+  font-size: 1.03rem;
+  line-height: 1.6;
+  color: var(--muted);
+  max-width: 68ch;
+  margin: 0 0 1.4rem 0;
+}
+
+.bl-section-title {
+  font-family: Georgia, "Palatino Linotype", "Book Antiqua", Palatino, serif;
+  font-size: 1.38rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 1.8rem 0 0.75rem 0;
+  padding-bottom: 0.35rem;
+  border-bottom: 1px solid var(--border);
+}
+
+/* Restrained batik-inspired rule */
+.bl-rule {
+  height: 1px;
+  background: linear-gradient(
+    90deg,
+    var(--sogan) 0%,
+    var(--gold) 28%,
+    var(--border) 62%,
+    transparent 100%
+  );
+  border: none;
+  margin: 1.2rem 0 1.5rem 0;
+}
+
+/* Museum-style metric strip */
+.bl-stat-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-top: 2px solid var(--sogan);
+  padding: 1rem 1.1rem;
+  height: 100%;
+}
+
+.bl-stat-label {
+  font-size: 0.73rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 0.35rem;
+}
+
+.bl-stat-value {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.75rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.15;
+}
+
+.bl-stat-note {
+  font-size: 0.82rem;
+  color: var(--muted);
+  margin-top: 0.3rem;
+}
+
+/* Editorial content plate / card */
+.bl-plate {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  padding: 1.25rem 1.35rem;
+  margin-bottom: 1rem;
+}
+
+.bl-plate-accent {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-left: 3px solid var(--gold);
+  padding: 1.1rem 1.3rem;
+  margin-bottom: 1rem;
+}
+
+.bl-motif-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  padding: 1rem 1.1rem;
+  height: 100%;
+}
+
+.bl-motif-name {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.12rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0.55rem 0 0.15rem 0;
+}
+
+.bl-motif-origin {
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--sogan);
+  margin-bottom: 0.45rem;
+}
+
+.bl-motif-text {
+  font-size: 0.88rem;
+  line-height: 1.5;
+  color: var(--muted);
+  margin: 0;
+}
+
+.bl-svg-frame {
+  background: var(--sand);
+  border: 1px solid var(--border);
+  padding: 0.55rem;
+  text-align: center;
+}
+
+.bl-svg-frame svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.bl-caption {
+  font-size: 0.78rem;
+  color: var(--muted);
+  margin-top: 0.35rem;
+  line-height: 1.4;
+}
+
+/* Result emphasis box */
+.bl-result-box {
+  background: var(--paper);
+  border: 1px solid var(--border-strong);
+  border-top: 3px solid var(--sogan);
+  padding: 1.25rem 1.4rem;
+  margin-bottom: 1rem;
+}
+
+.bl-result-class {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--ink);
+  margin: 0.15rem 0 0.25rem 0;
+  line-height: 1.15;
+}
+
+.bl-result-meta {
+  font-size: 0.9rem;
+  color: var(--muted);
+  margin: 0;
+}
+
+/* Sidebar styling */
+[data-testid="stSidebar"] {
+  background-color: var(--sand);
+  border-right: 1px solid var(--border);
+}
+
+.bl-brand {
+  padding: 0.25rem 0 0.9rem 0;
+  border-bottom: 1px solid var(--border-strong);
+  margin-bottom: 0.85rem;
+}
+
+.bl-brand-title {
+  font-family: Georgia, "Palatino Linotype", serif;
+  font-size: 1.45rem;
+  font-weight: 600;
+  color: var(--ink);
+  line-height: 1.15;
+  margin: 0;
+}
+
+.bl-brand-sub {
+  font-size: 0.76rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--sogan);
+  margin-top: 0.2rem;
+}
+
+.bl-sidebar-note {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--muted);
+  border-top: 1px solid var(--border);
+  padding-top: 0.75rem;
+  margin-top: 1.25rem;
+}
+
+.bl-mono {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+  font-size: 0.82rem;
+  color: var(--ink);
+}
+
+.bl-notice {
+  background: #F4ECE0;
+  border: 1px solid var(--border-strong);
+  border-left: 3px solid var(--sogan);
+  padding: 0.8rem 1rem;
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: var(--ink);
+  margin: 0.9rem 0;
+}
+
+.bl-footer {
+  margin-top: 2.8rem;
+  padding-top: 0.9rem;
+  border-top: 1px solid var(--border);
+  font-size: 0.8rem;
+  color: var(--muted);
+}
+
+/* Keep native buttons crisp & aligned with sogan palette */
+div.stButton > button[kind="primary"] {
+  background-color: var(--sogan);
+  border: 1px solid var(--sogan-dark);
+  color: #FFFDF9;
+  border-radius: 3px;
+  font-weight: 600;
+}
+
+div.stButton > button[kind="primary"]:hover {
+  background-color: var(--sogan-dark);
+  border-color: var(--sogan-dark);
+}
+
+div.stButton > button[kind="secondary"],
+div.stDownloadButton > button {
+  background-color: var(--paper);
+  border: 1px solid var(--border-strong);
+  color: var(--ink);
+  border-radius: 3px;
+}
+
+/* Responsive tweaks */
+@media (max-width: 768px) {
+  .block-container {
+    padding-top: 1.2rem;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+  .bl-stat-value {
+    font-size: 1.45rem;
+  }
+}

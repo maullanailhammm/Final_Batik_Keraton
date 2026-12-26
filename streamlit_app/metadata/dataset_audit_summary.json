@@ -1,0 +1,17 @@
+{
+  "files_found": 1799,
+  "usable_unique": 1799,
+  "expected_total_proposal": 1799,
+  "exact_md5_groups_raw": 0,
+  "exact_rgb_groups_readable": 0,
+  "near_duplicate_candidates": 429,
+  "unique_original_dimensions": 984,
+  "similarity_groups": 1414,
+  "non_singleton_similarity_groups": 349,
+  "largest_similarity_group": 5,
+  "cross_label_candidate_pairs": 0,
+  "largest_to_smallest_class_ratio": 1.281012658227848,
+  "dispositions": {
+    "kept": 1799
+  }
+}

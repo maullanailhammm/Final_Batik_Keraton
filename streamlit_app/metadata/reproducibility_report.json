@@ -1,0 +1,182 @@
+{
+  "artifact_type": "reproducibility_comparison",
+  "reference_sources": {
+    "metrics_file": "reference_metrics.json",
+    "predictions_file": "reference_predictions.csv",
+    "experiment_id": "s1_mobilenetv2",
+    "model": "MobileNetV2",
+    "scenario": 1,
+    "runtime_session": "20261124T171128163228Z"
+  },
+  "tolerances": {
+    "probability_abs_tol": 1e-05,
+    "metric_abs_tol": 0.0001
+  },
+  "metrics_comparison": {
+    "accuracy": {
+      "reference": 0.9090909090909091,
+      "generated": 0.9090909090909091,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "macro_specificity": {
+      "reference": 0.9696494797713925,
+      "generated": 0.9696494797713925,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "macro_precision": {
+      "reference": 0.9089014361386075,
+      "generated": 0.9089014361386075,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "macro_recall": {
+      "reference": 0.9136432350718064,
+      "generated": 0.9136432350718064,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "macro_f1": {
+      "reference": 0.9105906556688432,
+      "generated": 0.9105906556688432,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "macro_auc": {
+      "reference": 0.9813395143340132,
+      "generated": 0.9813395143340132,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "weighted_precision": {
+      "reference": 0.9094768030610294,
+      "generated": 0.9094768030610294,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "weighted_recall": {
+      "reference": 0.9090909090909091,
+      "generated": 0.9090909090909091,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "weighted_f1": {
+      "reference": 0.9086106017824495,
+      "generated": 0.9086106017824495,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "weighted_auc": {
+      "reference": 0.9806427974947429,
+      "generated": 0.9806427974947429,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    },
+    "test_loss": {
+      "reference": 0.3206513524055481,
+      "generated": 0.3206513524055481,
+      "difference": 0.0,
+      "abs_difference": 0.0,
+      "within_tolerance": true
+    }
+  },
+  "max_metric_abs_difference": 0.0,
+  "all_metrics_within_tolerance": true,
+  "confusion_matrix_exact_match": true,
+  "reference_confusion_matrix": [
+    [
+      46,
+      2,
+      3,
+      3
+    ],
+    [
+      3,
+      44,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      39,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      41
+    ]
+  ],
+  "generated_confusion_matrix": [
+    [
+      46,
+      2,
+      3,
+      3
+    ],
+    [
+      3,
+      44,
+      1,
+      1
+    ],
+    [
+      2,
+      1,
+      39,
+      0
+    ],
+    [
+      0,
+      0,
+      1,
+      41
+    ]
+  ],
+  "per_image_comparison": {
+    "total_images": 187,
+    "ground_truth_exact_matches": 187,
+    "predicted_label_exact_matches": 187,
+    "predicted_label_mismatches": 0,
+    "prediction_agreement_rate": 1.0,
+    "max_confidence_abs_diff": 2.9786682120835906e-08,
+    "mean_confidence_abs_diff": 1.0433587466960825e-08,
+    "max_probability_abs_diff": 2.9786682120835906e-08,
+    "mean_probability_abs_diff": 2.9919278096924654e-09,
+    "per_class_probability_diffs": {
+      "prob_kawung": {
+        "max_abs_diff": 2.965774537067034e-08,
+        "mean_abs_diff": 3.445395354733886e-09
+      },
+      "prob_mega_mendung": {
+        "max_abs_diff": 2.7553558323845095e-08,
+        "mean_abs_diff": 2.6560748626192025e-09
+      },
+      "prob_parang": {
+        "max_abs_diff": 2.9786682120835906e-08,
+        "mean_abs_diff": 2.961222956869144e-09
+      },
+      "prob_truntum": {
+        "max_abs_diff": 2.9487609909395474e-08,
+        "mean_abs_diff": 2.9050180645476306e-09
+      }
+    },
+    "probabilities_within_tolerance": true,
+    "mismatched_images": []
+  },
+  "exact_classification_reproduced": true,
+  "strict_numerical_reproduced": true
+}
